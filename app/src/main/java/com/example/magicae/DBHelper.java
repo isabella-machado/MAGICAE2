@@ -43,7 +43,7 @@ public class DBHelper extends SQLiteOpenHelper {
         valores.put(COLUMN_SENHA, senha);
 
         long resultado = db.insert(TABLE_USUARIOS, null, valores);
-        db.close();
+
         return resultado != -1;
     }
 
@@ -63,7 +63,7 @@ public class DBHelper extends SQLiteOpenHelper {
 
         int count = cursor.getCount();
         cursor.close();
-        db.close();
+
 
         return count > 0;
     }
